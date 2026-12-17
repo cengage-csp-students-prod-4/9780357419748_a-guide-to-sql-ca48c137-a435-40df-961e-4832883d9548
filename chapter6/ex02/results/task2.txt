@@ -1,0 +1,28 @@
+
+Status: FAILED!
+Check: 1
+Test: **Task 2:** Insert into the `LARGE_PROPERTY` table properties with a square footage is greater than **1,500** square feet
+Reason: Expected:
++------------+------------------------+-------+--------+--------------+-----------+
+| OFFICE_NUM |        ADDRESS         | BDRMS | FLOORS | MONTHLY_RENT | OWNER_NUM |
++------------+------------------------+-------+--------+--------------+-----------+
+|     1      | 105 North Illinois Rd. |   3   |   1    |   1650.00    |   KO104   |
+|     1      |   30 West Thomas Rd.   |   3   |   1    |   1400.00    |   BU106   |
+|     1      |     782 Queen Ln.      |   4   |   2    |   1900.00    |   AK102   |
+|     1      |      8 Laurel Dr.      |   4   |   2    |   2050.00    |   MO100   |
+|     2      |   447 Goldfield St.    |   3   |   2    |   1700.00    |   CO103   |
+|     2      |  594 Leatherwood Dr.   |   5   |   2    |   2750.00    |   KO104   |
++------------+------------------------+-------+--------+--------------+-----------+
+Found:
++------------+------------------------+-------+--------+--------------+-----------+
+| OFFICE_NUM |        ADDRESS         | BDRMS | FLOORS | MONTHLY_RENT | OWNER_NUM |
++------------+------------------------+-------+--------+--------------+-----------+
+|     1      |   30 West Thomas Rd.   |   3   |   1    |     1400     |   BU106   |
+|     1      |     782 Queen Ln.      |   4   |   2    |     1900     |   AK102   |
+|     1      | 105 North Illinois Rd. |   3   |   1    |     1650     |   KO104   |
+|     1      |      8 Laurel Dr.      |   4   |   2    |     2050     |   MO100   |
+|     2      |   447 Goldfield St.    |   3   |   2    |     1700     |   CO103   |
+|     2      |  594 Leatherwood Dr.   |   5   |   2    |     2750     |   KO104   |
++------------+------------------------+-------+--------+--------------+-----------+
+Error : AssertionError - 
+Timestamp: 2026-12-17 19:43:09.226962
