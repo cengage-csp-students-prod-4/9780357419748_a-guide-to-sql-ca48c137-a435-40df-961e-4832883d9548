@@ -1,27 +1,6 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: **Task 10:** Remove the `NONCAT` table from the KimTay Pet Supplies database
-Reason: Expected:
-+------------------+
-| Tables_in_KimTay |
-+------------------+
-|     CUSTOMER     |
-|     INVOICES     |
-|   INVOICE_LINE   |
-|       ITEM       |
-|    SALES_REP     |
-+------------------+
-Found:
-+------------------+
-| Tables_in_KimTay |
-+------------------+
-|     CUSTOMER     |
-|     INVOICES     |
-|   INVOICE_LINE   |
-|       ITEM       |
-|      NONCAT      |
-|    SALES_REP     |
-+------------------+
-Error : AssertionError - 
-Timestamp: 2026-12-17 19:16:24.054062
+Reason: The query returned the expected results.None
+Timestamp: 2026-12-17 19:17:05.009814
