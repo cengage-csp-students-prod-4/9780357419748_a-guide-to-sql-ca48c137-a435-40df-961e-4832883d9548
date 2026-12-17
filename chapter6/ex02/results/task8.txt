@@ -1,0 +1,30 @@
+
+Status: FAILED!
+Check: 1
+Test: **Task 8:** Add the **OCCUPIED** column to the `LARGE_PROPERTY` table
+Reason: Expected:
++--------------+--------------+------+-----+---------+-------+
+|    Field     |     Type     | Null | Key | Default | Extra |
++--------------+--------------+------+-----+---------+-------+
+|  OFFICE_NUM  | decimal(2,0) |  NO  | PRI |  NULL   |       |
+|   ADDRESS    |   char(25)   |  NO  | PRI |  NULL   |       |
+|    BDRMS     | decimal(2,0) | YES  |     |  NULL   |       |
+|    FLOORS    | decimal(2,0) | YES  |     |  NULL   |       |
+| MONTHLY_RENT | decimal(6,2) | YES  |     |  NULL   |       |
+|  OWNER_NUM   |   char(5)    | YES  |     |  NULL   |       |
+|   OCCUPIED   |   char(1)    | YES  |     |  NULL   |       |
++--------------+--------------+------+-----+---------+-------+
+Found:
++--------------+--------------+------+-----+---------+-------+
+|    Field     |     Type     | Null | Key | Default | Extra |
++--------------+--------------+------+-----+---------+-------+
+|  OFFICE_NUM  | decimal(2,0) |  NO  | PRI |  NULL   |       |
+|   ADDRESS    |   char(25)   |  NO  | PRI |  NULL   |       |
+|    BDRMS     | decimal(2,0) | YES  |     |  NULL   |       |
+|    FLOORS    | decimal(2,0) | YES  |     |  NULL   |       |
+| MONTHLY_RENT | decimal(6,2) | YES  |     |  NULL   |       |
+|  OWNER_NUM   |   char(5)    | YES  |     |  NULL   |       |
+|   OCCUPIED   |   char(1)    | YES  |     |    Y    |       |
++--------------+--------------+------+-----+---------+-------+
+Error : AssertionError - 
+Timestamp: 2026-12-17 23:56:19.835266
