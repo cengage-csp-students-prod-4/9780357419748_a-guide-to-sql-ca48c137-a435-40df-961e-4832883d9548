@@ -1,0 +1,18 @@
+
+Status: FAILED!
+Check: 1
+Test: **Task 6:** Delete every item in the `NONCAT` table for which the category is **HOR**
+Reason: Expected:
++----------+
+| COUNT(*) |
++----------+
+|    0     |
++----------+
+Found:
++----------+
+| COUNT(*) |
++----------+
+|    4     |
++----------+
+Error : AssertionError - 
+Timestamp: 2026-12-17 18:52:25.946269
