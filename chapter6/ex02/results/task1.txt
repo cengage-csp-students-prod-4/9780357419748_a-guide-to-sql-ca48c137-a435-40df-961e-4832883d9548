@@ -1,0 +1,28 @@
+
+Status: FAILED!
+Check: 1
+Test: **Task 1:** Create a `LARGE_PROPERTY` table with the structure shown below
+Reason: Expected:
++--------------+--------------+------+-----+---------+-------+
+|    Field     |     Type     | Null | Key | Default | Extra |
++--------------+--------------+------+-----+---------+-------+
+|  OFFICE_NUM  | decimal(2,0) |  NO  | PRI |  NULL   |       |
+|   ADDRESS    |   char(25)   |  NO  | PRI |  NULL   |       |
+|    BDRMS     | decimal(2,0) | YES  |     |  NULL   |       |
+|    FLOORS    | decimal(2,0) | YES  |     |  NULL   |       |
+| MONTHLY_RENT | decimal(6,2) | YES  |     |  NULL   |       |
+|  OWNER_NUM   |   char(5)    | YES  |     |  NULL   |       |
++--------------+--------------+------+-----+---------+-------+
+Found:
++--------------+--------------+------+-----+---------+-------+
+|    Field     |     Type     | Null | Key | Default | Extra |
++--------------+--------------+------+-----+---------+-------+
+|  OFFICE_NUM  |   tinyint    |  NO  |     |  NULL   |       |
+|   ADDRESS    | varchar(100) |  NO  |     |  NULL   |       |
+|    BDRMS     |   tinyint    |  NO  |     |  NULL   |       |
+|    FLOORS    |   tinyint    |  NO  |     |  NULL   |       |
+| MONTHLY_RENT |   smallint   | YES  |     |  NULL   |       |
+|  OWNER_NUM   |   char(5)    |  NO  |     |  NULL   |       |
++--------------+--------------+------+-----+---------+-------+
+Error : AssertionError - 
+Timestamp: 2026-12-17 19:38:54.620839
