@@ -23,12 +23,13 @@ DROP TABLE IF EXISTS `LARGE_PROPERTY`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
 CREATE TABLE `LARGE_PROPERTY` (
-  `OFFICE_NUM` tinyint NOT NULL,
-  `ADDRESS` varchar(100) NOT NULL,
-  `BDRMS` tinyint NOT NULL,
-  `FLOORS` tinyint NOT NULL,
-  `MONTHLY_RENT` smallint DEFAULT NULL,
-  `OWNER_NUM` char(5) NOT NULL
+  `OFFICE_NUM` decimal(2,0) NOT NULL,
+  `ADDRESS` char(25) NOT NULL,
+  `BDRMS` decimal(2,0) DEFAULT NULL,
+  `FLOORS` decimal(2,0) DEFAULT NULL,
+  `MONTHLY_RENT` decimal(6,2) DEFAULT NULL,
+  `OWNER_NUM` char(5) DEFAULT NULL,
+  PRIMARY KEY (`OFFICE_NUM`,`ADDRESS`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
@@ -38,7 +39,6 @@ CREATE TABLE `LARGE_PROPERTY` (
 
 LOCK TABLES `LARGE_PROPERTY` WRITE;
 /*!40000 ALTER TABLE `LARGE_PROPERTY` DISABLE KEYS */;
-INSERT INTO `LARGE_PROPERTY` VALUES (1,'30 West Thomas Rd.',3,1,1400,'BU106'),(1,'782 Queen Ln.',4,2,1900,'AK102'),(1,'105 North Illinois Rd.',3,1,1650,'KO104'),(1,'8 Laurel Dr.',4,2,2050,'MO100'),(2,'447 Goldfield St.',3,2,1700,'CO103'),(2,'594 Leatherwood Dr.',5,2,2750,'KO104');
 /*!40000 ALTER TABLE `LARGE_PROPERTY` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -224,4 +224,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-17 19:41:06
+-- Dump completed on 2026-12-17 20:19:34
