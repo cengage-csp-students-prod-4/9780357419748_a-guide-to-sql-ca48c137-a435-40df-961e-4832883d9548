@@ -1,0 +1,18 @@
+
+Status: FAILED!
+Check: 1
+Test: **Task 8:** Add a column named **ON_HAND_VALUE** to the `NONCAT` table
+Reason: Expected:
++---------------+--------------+------+-----+---------+-------+
+|     Field     |     Type     | Null | Key | Default | Extra |
++---------------+--------------+------+-----+---------+-------+
+| ON_HAND_VALUE | decimal(7,2) | YES  |     |  NULL   |       |
++---------------+--------------+------+-----+---------+-------+
+Found:
++---------------+--------------+------+-----+---------+-------------------+
+|     Field     |     Type     | Null | Key | Default |       Extra       |
++---------------+--------------+------+-----+---------+-------------------+
+| ON_HAND_VALUE | decimal(7,2) | YES  |     |  NULL   | VIRTUAL GENERATED |
++---------------+--------------+------+-----+---------+-------------------+
+Error : AssertionError - 
+Timestamp: 2026-12-17 19:01:37.404732
