@@ -1,0 +1,6 @@
+
+Status: PASSED!
+Check: 1
+Test:  **Task 11:** Delete the `LARGE_PROPERTY` table from the database
+Reason: The query returned the expected results.None
+Timestamp: 2026-12-18 00:07:05.587015
