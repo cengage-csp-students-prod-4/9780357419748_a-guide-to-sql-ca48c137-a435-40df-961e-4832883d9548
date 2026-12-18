@@ -1,20 +1,6 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: **Task 9:** Change the **OCCUPIED** column in the `LARGE_PROPERTY` table to **N** for `OWNER` `NUM` **KO104**
-Reason: Expected:
-+------------+------------------------+-------+--------+--------------+-----------+----------+
-| OFFICE_NUM |        ADDRESS         | BDRMS | FLOORS | MONTHLY_RENT | OWNER_NUM | OCCUPIED |
-+------------+------------------------+-------+--------+--------------+-----------+----------+
-|     1      | 105 North Illinois Rd. | NULL  |   1    |   1782.00    |   KO104   |    N     |
-|     2      |  594 Leatherwood Dr.   |   5   |   2    |   2871.00    |   KO104   |    N     |
-+------------+------------------------+-------+--------+--------------+-----------+----------+
-Found:
-+------------+------------------------+-------+--------+--------------+-----------+----------+
-| OFFICE_NUM |        ADDRESS         | BDRMS | FLOORS | MONTHLY_RENT | OWNER_NUM | OCCUPIED |
-+------------+------------------------+-------+--------+--------------+-----------+----------+
-|     1      | 105 North Illinois Rd. | NULL  |   1    |   1782.00    |   KO104   |    N     |
-|     2      |  594 Leatherwood Dr.   | NULL  |   2    |   2871.00    |   KO104   |    N     |
-+------------+------------------------+-------+--------+--------------+-----------+----------+
-Error : AssertionError - 
-Timestamp: 2026-12-18 00:01:33.248624
+Reason: The query returned the expected results.None
+Timestamp: 2026-12-18 00:03:10.623509
